@@ -4,7 +4,7 @@ import java.util.ArrayList;
 
 public class factors {
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
 
         int n = 20 ;
 

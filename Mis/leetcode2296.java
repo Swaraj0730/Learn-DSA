@@ -26,7 +26,7 @@ public class leetcode2296{
         }
         return sum ;
     }
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
 
         int[] arr = {1, 2, 3, 2, 5} ;
         System.out.println(missingInteger(arr));

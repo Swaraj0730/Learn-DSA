@@ -15,7 +15,7 @@ public class leetcode1464 {
         return Math.max(p1, p2);    
     }
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
         int[] nums = {1, 5, 4, 5};
         maxProduct(nums);
     }

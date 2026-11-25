@@ -21,7 +21,7 @@ public class sellGold {
         return sum ;
     }
 
-    public static void main(String[] args){
+    public static void main(Strings[] args){
 
         int[] arr = {2, 3, 5, 6, 8, 7};
         int k = 5 ;

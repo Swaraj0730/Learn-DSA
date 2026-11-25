@@ -2,7 +2,7 @@ package Mis;
 public class practice{
 
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
         
         int arr[] = {0,1,2,4,5,6};
         int actualSum = 0 ;

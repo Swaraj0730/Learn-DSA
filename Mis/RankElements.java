@@ -24,7 +24,7 @@ public class RankElements {
             System.out.println(i);
         }
     }
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
         int arr[] = {37,12,28,9,100,56,80,5,12};
 
         RankElem(arr);

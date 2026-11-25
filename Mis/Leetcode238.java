@@ -18,7 +18,7 @@ public class Leetcode238 {
 
         return result ;
     }
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
 
         int[] arr = {2, 1, 3, 4, 5};
         int[] result = findProduct(arr);

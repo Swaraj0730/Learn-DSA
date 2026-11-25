@@ -41,7 +41,7 @@ class MergeSort{
 
     }
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
         int arr[] = {8,5,4,7,3,2,7,9,4,3,1} ;
         divide(arr,0,arr.length-1);
         for(int num : arr){

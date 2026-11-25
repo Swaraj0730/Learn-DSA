@@ -19,7 +19,7 @@ public class Seive {
         }
     }
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
 
         int n = 40;
         boolean[] primes = new boolean[n+1];

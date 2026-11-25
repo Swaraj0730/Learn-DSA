@@ -17,7 +17,7 @@ class RecursiveBubbleSort{
         return Bubble_sort(arr,k-1);
 
     }
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
 
         int arr[] = {5,1,3,5,7,7,4,9};
         Bubble_sort(arr,arr.length);

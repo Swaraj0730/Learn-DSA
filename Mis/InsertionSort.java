@@ -19,7 +19,7 @@ public class InsertionSort {
         return InsertionSortReccursive(nums, n-1) ;
     }
 
-    public static void main(String[] args) {
+    public static void main(Strings[] args) {
         int[] nums = {7, 4, 1, 5, 3};
 
         int[] arr = InsertionSortReccursive(nums, nums.length) ;
