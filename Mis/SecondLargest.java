@@ -16,7 +16,7 @@ public class SecondLargest {
         }
         return secLargest ;
     }
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
 
         int[] nums = {9,8, 8, 7, 6, 5} ;
         int ans = secondLargest(nums) ;

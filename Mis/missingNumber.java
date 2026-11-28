@@ -75,7 +75,7 @@ public class missingNumber{
         return result  ;
     }
 
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
         int[] nums = {0,1, 2, 4, 5, 6};
         int result1 = missingNum(nums);
         System.out.println(result1);

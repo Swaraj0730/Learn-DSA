@@ -21,7 +21,7 @@ public class RemoveDuplicate {
     }
 
 
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
         int nums[] = {0, 0, 3, 3, 5, 6};
         int count = removeDuplicates(nums);
         System.out.println(count);

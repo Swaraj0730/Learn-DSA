@@ -35,7 +35,7 @@ public class Leetcode1296{
         }
         System.out.println(temp);
     }
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
 
         int[] arr = {3,2,1,2,3,4,3,4,5,9,10,11};
         int k = 3 ;

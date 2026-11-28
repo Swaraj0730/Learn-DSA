@@ -15,7 +15,7 @@ public class MoveZerosToEnd {
         }
       
     }
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
         int[] nums = {0,1,4,0,5,2};
         moveZeroesToEnd(nums);
         for(int num : nums){

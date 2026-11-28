@@ -17,7 +17,7 @@ public class Prime {
 
     }
 
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
 
         int n = 20 ;
         for(int i = 1 ; i <=n ; i++){

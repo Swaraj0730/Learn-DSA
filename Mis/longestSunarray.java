@@ -28,7 +28,7 @@ public class longestSunarray {
         return maxLen ;
     }
 
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
 
         int nums[] = {10, 5, 2, 7, 1, 9};
         int k = 15 ;

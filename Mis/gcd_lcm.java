@@ -16,7 +16,7 @@ public class gcd_lcm{
         return lcm ;
     }
 
-    public static void main(Strings[] args) {
+    public static void main(String[] args) {
 
         System.out.println(gcd(6,8));
         System.out.println(lcm(6, 8));

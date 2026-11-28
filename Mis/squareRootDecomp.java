@@ -4,7 +4,7 @@ import java.util.Arrays;
 
 public class squareRootDecomp {
 
-    public static void main(Strings[] args){
+    public static void main(String[] args){
 
         int[] arr = {1, 3, 5, 2, 7, 6, 3, 1, 4, 8} ;
         int n = arr.length ;
