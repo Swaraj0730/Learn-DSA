@@ -1,19 +1,46 @@
 package Mis;
+
+import java.util.HashMap;
+
 public class practice{
 
 
     public static void main(String[] args) {
-        
-        int arr[] = {0,1,2,4,5,6};
-        int actualSum = 0 ;
-        int sum = 0 ;
-        int i = 0 ;
-        while(i < arr.length){
-            actualSum = actualSum + i ;
-            sum = sum + arr[i] ;
-            i++;
+
+        String s = "aacc" ;
+        String t = "ccac" ;
+
+        System.out.println(isAnagram(s, t));
+
+    }
+
+    public static boolean isAnagram(String s, String t) {
+
+        if(s.length() == 0 || t.length() == 0 ){
+            return false ;
         }
-        System.out.println(actualSum);
-        System.out.println(sum);
+
+        if(s.length() != t.length()){
+            return false ;
+        }
+
+        HashMap<Character, Integer> map = new HashMap<>();
+        char[] arr = s.toCharArray() ;
+
+        for(char ch : s.toCharArray()){
+            map.put(ch, map.getOrDefault(ch , 0 ) + 1) ;
+        }
+        System.out.println(map);
+
+        for(char ch : t.toCharArray()){
+            if(!map.containsKey(ch)){
+               return false ;
+            }
+            map.put(ch, map.get(ch) - 1 );
+            if( map.get(ch) == 0){
+                map.remove(ch) ;
+            }
+        }
+        return map.isEmpty() ;
     }
 }
