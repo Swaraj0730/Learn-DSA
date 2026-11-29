@@ -27,7 +27,7 @@ public class findAllIndex {
         if(arr[index] == target){
             list.add(index);
         }
-        ArrayList<Integer> ansFromBefore = findAll2(arr, target, index + 1 );
+        ArrayList<Integer> ansFromBefore = findAll2( arr, target, index + 1 );
 
         list.addAll(ansFromBefore);
 
