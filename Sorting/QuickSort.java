@@ -23,7 +23,6 @@ public class QuickSort {
         int m = s + (e - s)/2 ;
         int pivot = arr[m];
 
-
         while( s <= e ){
             while(arr[s] < pivot){
                 s++;
@@ -38,9 +37,7 @@ public class QuickSort {
                 s++;
                 e--;
             }
-
-            // pivot is at correct index now recursiveley sort the 2 parts 
-
+            // pivot is at correct index now recursiveley sort the 2 parts
             sort(arr, low, e);
             sort(arr, s, high);
         }
