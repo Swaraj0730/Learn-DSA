@@ -8,7 +8,7 @@ public class KthSmallest {
     public static void main(String[] args){
 
         int[] nums = {10, 5, 4, 3, 48, 6, 2, 33, 53, 10} ;
-        System.out.println(findKtSmallestElement(nums, 3));
+        System.out.println(findKtSmallestElement(nums, 3 ));
 
     }
 
